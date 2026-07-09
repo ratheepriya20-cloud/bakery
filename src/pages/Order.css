@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+.order-page{
+  min-height:100vh;
+  padding:80px 8%;
+  background:#fffaf5;
+}
+
+.order-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.order-left h4{
+  color:#d97706;
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.order-left h1{
+  font-size:55px;
+  color:#111827;
+  margin-bottom:20px;
+}
+
+.order-left p{
+  color:#6b7280;
+  line-height:1.8;
+  margin-bottom:30px;
+}
+
+.order-left img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  border-radius:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.order-right{
+  background:white;
+  padding:40px;
+  border-radius:25px;
+  box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.order-right h2{
+  text-align:center;
+  color:#111827;
+  margin-bottom:25px;
+}
+
+.order-right form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.order-right input,
+.order-right select,
+.order-right textarea{
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  outline:none;
+  font-size:15px;
+}
+
+.order-right input:focus,
+.order-right select:focus,
+.order-right textarea:focus{
+  border-color:#d97706;
+}
+
+.order-right button{
+  background:#d97706;
+  color:white;
+  border:none;
+  padding:15px;
+  border-radius:50px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.4s;
+}
+
+.order-right button:hover{
+  background:#b45309;
+  transform:translateY(-3px);
+}
+button{
+  position:relative;
+  overflow:hidden;
+}
+
+button::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-100%;
+  width:100%;
+  height:100%;
+  background:rgba(255,255,255,.25);
+  transition:.5s;
+}
+
+button:hover::before{
+  left:100%;
+}
+
+@media(max-width:900px){
+
+  .order-container{
+    grid-template-columns:1fr;
+  }
+
+  .order-left h1{
+    font-size:40px;
+  }
+
+  .order-left img{
+    height:300px;
+  }
+}

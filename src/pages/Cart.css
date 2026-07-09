@@ -1,0 +1,107 @@
+.cart-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fff7f0, #ffe9dc);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.cart-page h1 {
+  text-align: center;
+  font-size: 40px;
+  color: #4a2c2a;
+  margin-bottom: 20px;
+}
+
+/* Empty text */
+.cart-page h2 {
+  text-align: center;
+  color: #777;
+  font-size: 22px;
+  margin-top: 40px;
+}
+
+/* ⭐ BACK BUTTON */
+.back-btn {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #ff7a59, #ff4d4d);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 15px rgba(255, 122, 89, 0.3);
+}
+
+.back-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 122, 89, 0.4);
+}
+
+/* Cart item */
+.cart-item {
+  width: 70%;
+  margin: 20px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border-left: 6px solid #ff7a59;
+  transition: 0.3s ease;
+}
+
+.cart-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.cart-item img {
+  width: 85px;
+  height: 85px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Text */
+.cart-item h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.cart-item p {
+  color: #ff7a59;
+  font-weight: bold;
+}
+
+/* Remove button */
+.cart-item button {
+  background: #ff3b3b;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-item button:hover {
+  background: #d60000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cart-item {
+    flex-direction: column;
+    width: 90%;
+    text-align: center;
+    gap: 10px;
+  }
+}

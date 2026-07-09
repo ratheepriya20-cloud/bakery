@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.menu-hero{
+  width:100%;
+  min-height:100vh;
+  background:url("https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1800");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.menu-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+
+.menu-content{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  max-width:800px;
+  padding:20px;
+}
+
+.menu-content h4{
+  color:#fbbf24;
+  font-size:22px;
+  letter-spacing:3px;
+  margin-bottom:15px;
+  text-transform:uppercase;
+}
+
+.menu-content h1{
+  font-family:'Playfair Display', serif;
+  color:white;
+  font-size:72px;
+  line-height:1.1;
+  margin-bottom:25px;
+}
+
+.menu-content p{
+  color:#f3f4f6;
+  font-size:18px;
+  line-height:1.8;
+  margin-bottom:35px;
+}
+
+.menu-content button{
+  border:none;
+  background:#d97706;
+  color:white;
+  padding:16px 40px;
+  border-radius:50px;
+  font-size:17px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.4s;
+  box-shadow:0 10px 30px rgba(217,119,6,.35);
+}
+
+.menu-content button:hover{
+  background:#b45309;
+  transform:translateY(-5px);
+}
+
+@media(max-width:992px){
+
+  .menu-content h1{
+    font-size:55px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .menu-content h1{
+    font-size:42px;
+  }
+
+  .menu-content p{
+    font-size:16px;
+  }
+
+}
+
+@media(max-width:480px){
+
+  .menu-content h1{
+    font-size:34px;
+  }
+
+  .menu-content h4{
+    font-size:18px;
+  }
+
+  .menu-content button{
+    width:100%;
+  }
+
+}

@@ -1,0 +1,220 @@
+.footer{
+  width: 100%;
+  background: #2d1b12;
+  color: white;
+  padding-top: 60px;
+}
+
+.footer-container{
+  width: 90%;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 40px;
+
+  padding-bottom: 50px;
+}
+
+.footer-box h2{
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #ffb347;
+}
+
+.footer-box p{
+  margin-bottom: 12px;
+  line-height: 28px;
+  color: #ddd;
+}
+
+.footer-box a{
+  display: block;
+  text-decoration: none;
+  color: #ddd;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.footer-box a:hover{
+  color: #ffb347;
+}
+
+.address{
+  margin-top: 20px;
+}
+
+.social-icons{
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.social-icons a{
+  width: 45px;
+  height: 45px;
+  background: #ff7b00;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  font-size: 20px;
+
+  transition: 0.3s;
+}
+
+.social-icons a:hover{
+  transform: translateY(-5px);
+  background: white;
+  color: #ff7b00;
+}
+
+.footer-bottom{
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  padding: 20px 0;
+}
+
+.footer-bottom p{
+  color: #ccc;
+}
+/* =========================
+   TABLET (991px)
+========================= */
+@media (max-width: 991px) {
+
+  .hero-content h1 {
+    font-size: 55px;
+  }
+
+  .categories h1,
+  .popular h1,
+  .why-section h2 {
+    font-size: 40px;
+  }
+
+  .stats-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =========================
+   MOBILE (768px)
+========================= */
+@media (max-width: 768px) {
+
+  .hero {
+    min-height: 90vh;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-buttons button {
+    width: 220px;
+  }
+
+  .categories,
+  .popular,
+  .why-section {
+    padding: 70px 20px;
+  }
+
+  .categories h1,
+  .popular h1,
+  .why-section h2 {
+    font-size: 34px;
+  }
+
+  .category-container,
+  .popular-container,
+  .why-container {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card img,
+  .popular-card img {
+    height: 240px;
+  }
+
+  .stats-section {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 60px 20px;
+  }
+
+  .stat-box h1 {
+    font-size: 45px;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+@media (max-width: 480px) {
+
+  .hero-content span {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+    max-width: 250px;
+    padding: 12px 20px;
+  }
+
+  .categories h1,
+  .popular h1,
+  .why-section h2 {
+    font-size: 28px;
+  }
+
+  .category-card img,
+  .popular-card img {
+    height: 220px;
+  }
+
+  .category-content,
+  .popular-content,
+  .why-box {
+    padding: 20px;
+  }
+
+  .stats-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .stat-box h1 {
+    font-size: 38px;
+  }
+
+  .stat-box p {
+    font-size: 16px;
+  }
+}

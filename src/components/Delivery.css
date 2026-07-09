@@ -1,0 +1,28 @@
+.delivery{
+  width: 100%;
+  padding: 120px 8%;
+  background: #d97706;
+  text-align: center;
+  color: white;
+}
+
+.delivery h2{
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.delivery p{
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.delivery button{
+  padding: 15px 40px;
+  border: none;
+  background: white;
+  color: #d97706;
+  border-radius: 10px;
+  font-weight: bold;
+}
