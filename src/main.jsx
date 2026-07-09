@@ -6,7 +6,7 @@
 console.log("APP RUNNING");
   ReactDOM.createRoot(document.getElementById("root")).render(
     <CartProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/bakery/">
         <App />
       </BrowserRouter>
     </CartProvider>
